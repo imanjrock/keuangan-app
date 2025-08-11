@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Aplikasi Pencatatan Keuangan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Pencatatan Keuangan</h1>
+
+  <form id="form-transaksi">
+    <label>Tanggal:</label>
+    <input type="date" id="tanggal" required>
+
+    <label>Deskripsi:</label>
+    <input type="text" id="deskripsi" required>
+
+    <label>Akun Debit:</label>
+    <select id="akun-debit" required>
+      <option value="">-- Pilih Akun --</option>
+      <option value="Kas">Kas</option>
+      <option value="Piutang">Piutang</option>
+      <option value="Beban Operasional">Beban Operasional</option>
+    </select>
+
+    <label>Akun Kredit:</label>
+    <select id="akun-kredit" required>
+      <option value="">-- Pilih Akun --</option>
+      <option value="Penjualan">Penjualan</option>
+      <option value="Utang">Utang</option>
+      <option value="Kas">Kas</option>
+    </select>
+
+    <label>Jumlah (Rp):</label>
+    <input type="number" id="jumlah" required>
+
+    <button type="submit">Simpan Transaksi</button>
+  </form>
+
+  <h2>Riwayat Transaksi</h2>
+  <table id="tabel-transaksi">
+    <thead>
+      <tr>
+        <th>Tanggal</th>
+        <th>Deskripsi</th>
+        <th>Debit</th>
+        <th>Kredit</th>
+        <th>Jumlah (Rp)</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
